@@ -1,0 +1,5 @@
+discord.py>=2.3.0
+python-dotenv
+pillow
+aiohttp
+flask
